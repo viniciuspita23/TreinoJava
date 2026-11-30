@@ -1,4 +1,4 @@
-package ExerciciosPOO.ExerciciosLogica;
+package ExerciciosLogica.Exercicio01;
 
 import java.util.Scanner;
 
